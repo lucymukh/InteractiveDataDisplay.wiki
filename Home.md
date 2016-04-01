@@ -15,15 +15,15 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
 
 1. **Get the IDD release scripts.** See [README](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/README.md) file about how to get IDD using bower. 
 
-To use IDD in a global namespace, add a reference both to idd.css and idd.js files; for example:
+    To use IDD in a global namespace, add a reference both to idd.css and idd.js files; for example:
 
-```html
-<link rel="stylesheet" type="text/css" href="../src/css/idd.css" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script> 
-<script src="https://code.jquery.com/jquery-2.1.4.min.js"></script> 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/rxjs/3.1.2/rx.lite.min.js"></script> 
-<script src="scripts/idd.js"></script> 
-```
+    ```html
+    <link rel="stylesheet" type="text/css" href="../src/css/idd.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script> 
+    <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/rxjs/3.1.2/rx.lite.min.js"></script> 
+    <script src="scripts/idd.js"></script> 
+    ```
 
 2. Add a `<div>` element to the page which should be turned to a IDD plot; add the attribute `data-idd-plot` to the `<div>` (see more details on the attribute in the section Plot, Figure and Chart) and set its width and height as follows:
 
