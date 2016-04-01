@@ -15,7 +15,7 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
 
 1. **Get the IDD release scripts.** See [README](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/README.md) file about how to get IDD using bower. 
 
-    To use IDD in a global namespace, add a reference both to idd.css and idd.js files; for example:
+    To use IDD in a global namespace, add references to idd.css and idd.js files; for example:
 
     ```html
     <link rel="stylesheet" type="text/css" href="../src/css/idd.css" />
@@ -27,10 +27,15 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
 
 2. Add a `<div>` element to the page which should be turned to a IDD plot; add the attribute `data-idd-plot` to the `<div>` (see more details on the attribute in the section Plot, Figure and Chart) and set its width and height as follows:
 
-```html
-<div id="myplot" data-idd-plot="chart" style="width: 800px; height: 600px;">
-```
+    ```html
+    <div id="myplot" data-idd-plot="chart" style="width: 800px; height: 600px;">
+    ```
 
+3. Initialize the plot in JavaScript code by calling the `InteractiveDataDisplay.asPlot()` function with the `<div>` passed as a parameter (either its id or DOM element) after the document is loaded:
+
+    ```javascript
+    InteractiveDataDisplay.asPlot(“myplot”);
+    ```
 
 ## Plots
 
