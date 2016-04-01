@@ -1,27 +1,43 @@
 # Containers
 Plot
+
 Figure
+
 Chart
+
 ChartViewer
 
 # Plots
 Polyline
+
 [Markers](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)
+
 Bar Chart
+
 Heatmap
+
 DOM Plot
+
 Bing Maps
 
 # Uncertain Data
 Box-and-whisker
+
 Petals
+
 Bull-eyes
+
 Uncertain heatmap
 
 # Other Topics
 Axes
+
 Legend
+
 Color Palette
+
 Navigation
+
 Bound Plots
+
 Tooltips and Probes
