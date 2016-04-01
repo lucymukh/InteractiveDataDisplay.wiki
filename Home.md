@@ -1,7 +1,6 @@
 ## Overview
 
-Interactive Data Display for JavaScript (or IDD for short) is a set of extensible controls for data visualization. Visualization is a graphical representation of specified input data; a picture reflecting some aspects of input data. In most cases, data comes as a set of points with additional optional information about some of the points. Data is considered dynamic, and visualization reflects the changes.
-
+Interactive Data Display for JavaScript (or IDD for short) is a set of extensible controls for data visualization. Visualization is a graphical representation of specified input data; a picture reflecting some aspects of input data. Data is considered dynamic and visualization should reflect the changes.
 Interactivity and navigation are highly important for exploratory purposes.
 
 ### Supported browsers
