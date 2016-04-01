@@ -45,20 +45,21 @@ A root plot that has children plots is called **master**, and its children are c
 
 Plot is hosted in a `<div>` element which must be marked with the attribute `data-idd-plot`. Its value is specific according to particular plot type (e.g. `chart`, `plot`, `polyline` etc). Then the element is passed to the `InteractiveDataDisplay.asPlot()` method which turns the `<div>` to the particular plot and initializes it.
 
-The following sample code renders two polylines:
+The following sample code renders a polyline with data and style defined in the HTML:
 
 ```html
 <script type="application/javascript">
     $(document).ready(function () {
-	var plot = InteractiveDataDisplay.asPlot($("#plot"));
-        plot.get("line1").draw({ y:[-0.2, 0.2, 0, -0.3, 0.3, 0.25, 0.05, 0.1, -0.1] });
-        plot.get("line2").draw({ y:[0.3, 0, 0.25, -0.1, 0.1, -0.2, 0.3, -0.1, 0] });
+	InteractiveDataDisplay.asPlot($("#plot"));
     }
 </script>
 …
-<div id="plot" data-idd-plot="plot" style="width: 400px; height: 300px">
-    <div id="line1" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:green" />
-    <div id="line2" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:blue" />
+<div id="plot" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:green" style="width: 400px; height: 300px">
+y 
+-0.2
+0.2
+0
+-0.3
 </div>
 ```
 
