@@ -57,8 +57,8 @@ The following sample code renders two polylines:
 </script>
 …
 <div id="plot" data-idd-plot="plot" style="width: 400px; height: 300px">
-    <div id="line1" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:green"></div>
-    <div id="line2" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:blue"/></div>
+    <div id="line1" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:green" />
+    <div id="line2" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:blue" />
 </div>
 ```
 
