@@ -52,11 +52,35 @@ Auto fit rectangle is computed from plot **bounding rectangle** and **screen pad
 
 Plot bounding rectangle is minimum rectangle in plot coordinates that contains all points of graphic elements produced by inner plots. Plot bounds computational algorithm is plot specific and if not defined than default rectangle `[0, 1] x [0, 1]` is visible.
 
-Screen bounding rectangle of a plot is a minimum rectangle that contains all screen representations of graphic elements of inner plots. It adds screen padding to plot bounding rectangle. Default padding is 20 pixels. To change it reassign variable `InteractiveDataDisplay.Padding`.
+Screen bounding rectangle of a plot is a minimum rectangle that contains all screen representations of graphic elements of inner plots. It adds screen padding to plot bounding rectangle. To change it, reassign variable `InteractiveDataDisplay.Padding`.
 
 In auto fit mode if data is changed dynamically auto fit rectangle changes so that all the data is always visible and aspect ratio remains the same. It is possible to show auto fit rectangle manually by performing fit-to-view (by mouse double-click if navigation is available or by calling `InteractiveDataDisplay.Plot.fitToView()` method).
 
+## Plot, Figure and Chart
 
-## Plots
+The basic object of IDD is a **plot**. Plot is a ready to use control that provides algorithms to layout and render graphic elements. Plot is hosted in a `<div>` element (only one plot can be hosted in a single `<div>` element) used as a visual output of the plot. This `<div>` element determines the screen region for the plot. 
+
+A root plot that has children plots is called **master**, and its children are called dependent plots. Therefore plots can have tree-structure, but all children consider the root plot as their master. Each master plot layouts its children plots so that they all have the same output screen region.
+
+Plot is hosted in a `<div>` element which must be marked with the attribute `data-idd-plot`. Its value is specific according to particular plot type (e.g. `chart`, `plot`, `polyline` etc). Then the element is passed to the `InteractiveDataDisplay.asPlot()` method which turns the `<div>` to the particular plot and initializes it.
+
+The following sample code renders two polylines:
+
+```html
+<script type="application/javascript">
+    $(document).ready(function () {
+	var plot = InteractiveDataDisplay.asPlot($("#plot"));
+        plot.get("line1").draw({ y:[-0.2, 0.2, 0, -0.3, 0.3, 0.25, 0.05, 0.1, -0.1] });
+        plot.get("line2").draw({ y:[0.3, 0, 0.25, -0.1, 0.1, -0.2, 0.3, -0.1, 0] });
+    }
+</script>
+…
+<div id="plot" data-idd-plot="plot" style="width: 400px; height: 300px">
+    <div id="line1" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:green"></div>
+    <div id="line2" data-idd-plot="polyline" data-idd-style="thickness:3; stroke:blue"/></div>
+</div>
+```
+
+## Available Plots
 
 **Markers** plot displays data as a collection of points, each having the value of one data series determining the position on the horizontal axis and the value of the other data series determining the position on the vertical axis. Also data series can be bound to marker size and color, and other appearance settings. [Read more...](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)
