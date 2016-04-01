@@ -63,6 +63,18 @@ y
 </div>
 ```
 
+There are predefined values that can be used as value of the attribute `data-idd-plot`. 
+
+The value `figure` defines a **figure** plot. It is a master plot and it maintains and layouts a number of `div` elements with user-defined placement. Figure overrides the default plot layout algorithm and makes a layout of inner plots, axes and other elements in accordance with the `data-idd-placement` attribute set in HTML or `placement` argument in imperative API. Placement is set when initializing and it cannot be changed later. Supported placement values are: left, right, top, bottom, and center. All other elements are positioned by default within the host element of the figure.
+Plots are placed in the center of a figure, axes and titles are placed in the side slots. Figure object provides two-pass algorithm that prevents well-known loop occurring on resize of figure with fixed aspect ratio: figure resize forces update of plot-to-screen transform which adjusts labels on the axes. Change of label size may result in change of central part size which again updates plot-to-screen transform which in turn leads to axes label updates and so on.
+Besides the get method of plot, figure has special method to find particular axis by its placement: getAxes(placement). If parameter is undefined then the method will return all axes added to the figure.
+Chart element is prepackaged figure with horizontal and vertical axes, grid lines, legend and title. All chart elements (axes, plots and grid) uses shared data transform. If chart’s data transform is changed, it is automatically propagated.
+Several plots located on one page can be bound. That means binging of their visible rectangles, i.e. if one of the plot is navigated, the bound plot shows the same visible rectangle. Note that screen sizes of the plots may differ, only visible rectangle in plot coordinates is the same. Binding is always two-way, to make it one-way navigation at one of the plots can be disabled. It is possible to bind just vertical or horizontal ranges of the visible rectangles or full plot region.
+An example of binding creation is below. The filter parameter is optional and can be one of the following values: “vh”, “v”, “h”. Default value is “vh”.
+ 
+Only master plots can be bound. In case of attempting to bind dependent plot, its master plot is used instead. Method destroy() is called to remove the binding.
+
+
 ## Available Plots
 
 **Markers** plot displays data as a collection of points, each having the value of one data series determining the position on the horizontal axis and the value of the other data series determining the position on the vertical axis. Also data series can be bound to marker size and color, and other appearance settings. [Read more...](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)
