@@ -13,7 +13,7 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
 
 ### How to start?
 
-1. **Get the IDD release scripts.** See [README](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/README.md) file about how to get IDD using bower. 
+1. Get the IDD release scripts. See [README](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/README.md) file about how to get IDD using bower. 
 
     To use IDD in a global namespace, add references to idd.css and idd.js files; for example:
 
