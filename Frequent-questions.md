@@ -8,7 +8,7 @@
 
 [How can I clear a plot?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-clear-a-plot%3F)
 
-[How can I hide a plot?]
+[How can I hide a plot?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/%5BHow-can-I-hide-a-plot%3F%5D)
 
 [How can I move a legend or make it draggable?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-move-a-legend-or-make-it-draggable%3F)
 
