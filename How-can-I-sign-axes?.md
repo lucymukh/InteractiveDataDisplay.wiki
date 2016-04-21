@@ -1,6 +1,6 @@
 For example you want to add "X" and "Y" axes
 
-Add additional divs into chart div. Set ___"idd-horizontalTitle"___ or ___"idd-verticalTitle"___ as a class to choose title direction and set ___data-idd-placement___ attribute  as "left", "right", "top" or "bottom" to choose axis arrangement
+Add additional divs into chart div. Set __"idd-horizontalTitle"__ or __"idd-verticalTitle"___ as a class to choose title direction and set __data-idd-placement__ attribute  as "left", "right", "top" or "bottom" to choose axis arrangement
 
 Example:  
 <div id="chart" data-idd-plot="chart" style="width: 100%; height: 480px;"> 
