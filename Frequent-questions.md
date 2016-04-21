@@ -14,7 +14,7 @@
 
 [How can I hide a legend in a chart?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-hide-a-legend-in-a-chart%3F)
 
-[How can I sign axes?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-sign-axes%3F)
+[How can I add axes labels (titles)?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-sign-axes%3F)
 
 
 
