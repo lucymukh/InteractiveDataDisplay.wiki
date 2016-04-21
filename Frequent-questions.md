@@ -4,6 +4,8 @@
 
 [How can I add mouse navigation to IDD figure?](http://stackoverflow.com/questions/36692307/add-mouse-navigation-to-idd-figure)
 
+[How can I change plot data?]
+
 [How can I clear a plot?]
 
 [How can I move a legend or make it draggable?]
