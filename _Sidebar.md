@@ -1,4 +1,4 @@
-[Home](https://github.com/predictionmachines/InteractiveDataDisplay/wiki)
+[Home](https://github.com/predictionmachines/InteractiveDataDisplay/wiki)  
 [FAQ](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Frequent-questions)
 
 # Containers
