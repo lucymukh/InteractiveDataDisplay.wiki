@@ -8,6 +8,8 @@
 
 [How can I clear a plot?]
 
+[How can I hide a plot?]
+
 [How can I move a legend or make it draggable?]
 
 [How can I hide a legend?]
