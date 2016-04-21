@@ -4,7 +4,7 @@
 
 [How can I add mouse navigation to IDD figure?](http://stackoverflow.com/questions/36692307/add-mouse-navigation-to-idd-figure)
 
-[How can I change plot data?]
+[How can I change plot data?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-change-plot-data%3F)
 
 [How can I clear a plot?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-clear-a-plot%3F)
 
