@@ -1,0 +1,1 @@
+Add ****data-idd-style="isLegendVisible: false"**** to chart's div. 
