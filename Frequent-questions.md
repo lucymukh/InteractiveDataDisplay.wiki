@@ -6,13 +6,13 @@
 
 [How can I change plot data?]
 
-[How can I clear a plot?]
+[How can I clear a plot?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-clear-a-plot%3F)
 
 [How can I hide a plot?]
 
 [How can I move a legend or make it draggable?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-move-a-legend-or-make-it-draggable%3F)
 
-[How can I hide a legend?]
+[How can I hide a legend in a chart?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-hide-a-legend-in-a-chart%3F)
 
 [How can I sign axes?]
 
