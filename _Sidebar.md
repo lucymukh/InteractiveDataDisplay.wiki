@@ -5,7 +5,7 @@
 Plot  
 Figure  
 Chart  
-ChartViewer
+[ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/ChartViewer)
 
 # Plots
 Polyline  
