@@ -1,0 +1,1 @@
+A composition of IDD controls that displays a chart, a legend, a navigation panel and probes control.
