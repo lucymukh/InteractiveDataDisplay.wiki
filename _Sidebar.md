@@ -1,5 +1,6 @@
 [Home](https://github.com/predictionmachines/InteractiveDataDisplay/wiki)  
 [FAQ](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Frequent-questions)
+[UI Guidelines](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/UI-Guidelines)  
 
 # Containers
 Plot  
