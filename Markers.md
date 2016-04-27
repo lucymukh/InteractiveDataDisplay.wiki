@@ -150,6 +150,7 @@ interface MarkerShape {
     getBoundingBox? (data: Object) : Rect;
     getPadding? (data: Object) : Padding;
     getLegend? (data: Object) : Legend;
+    getTooltip? (originalData: Object, index: int) : Tooltip;
 }
 
 type Point {
