@@ -12,7 +12,7 @@ Chart
 Polyline  
 [Markers](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)  
 Bar Chart  
-Heatmap  
+[Heatmap](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)  
 DOM Plot  
 Bing Maps
 
