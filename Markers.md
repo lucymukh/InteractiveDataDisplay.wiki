@@ -136,6 +136,29 @@ Used only when the `data.size` is an array of numbers; otherwise, it is ignored.
 
 If some element of `x` or `y` has value `NaN`, the corresponding marker is not displayed.
 
+### Uncertain Data
+
+The shapes `"petals"`, `"bull-eye"`, `"boxwhisker"` allow to draw `data` if one of the properties is uncertain. Uncertain variable is represented as a set of quantiles.
+Particular qualities for each shape are described below.
+
+#### Petals
+A kind of markers when shape indicates level of uncertainty. 
+Size is default and same for all markers. Property `size` is a set of quantiles which contains `median`, `lower95`,  `upper95` (arrays of numbers). 
+`sizePalette` is unnecessary.
+
+#### Bull-eyes
+
+A kind of markers when outer and inner colors indicate level of uncertainty. 
+- `size` is a number (a size in pixels, same for all markers).
+- `color` is a set of quantiles which contains `median`, `lower95`, `upper95` (arrays of numbers). 
+
+#### Box-and-whisker
+
+https://en.wikipedia.org/wiki/Box_plot
+- `size` is a number (a size in pixels, same for all markers).
+- `color` is a string color (same for all markers).
+- `y` is a set of quantiles, which contains `median`, `lower68`, `upper68`, `lower95`, `upper95` (arrays of numbers). 
+
 ### Custom Shape
 
 #### Implementing Shape
@@ -185,6 +208,10 @@ type DataToScreen {
 type Legend {
     thumbnail: HtmlElement;
     content: HtmlElement;
+}
+
+type TooltipData {
+    [property: string]: number;
 }
 ```
 
