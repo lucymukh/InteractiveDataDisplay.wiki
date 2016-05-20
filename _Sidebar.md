@@ -10,7 +10,7 @@ Chart
 [ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/ChartViewer)
 
 # Plots
-Polyline  
+[Polyline](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Polyline)  
 [Markers](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)  
 Bar Chart  
 [Heatmap](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)  
