@@ -35,7 +35,7 @@ and a legend.
 The following example adds `"polyline"` plot to the `chart`; `x` and `y` are numeric arrays determining position of line.
 
 ```JavaScript
-chart.polyline("line", { x: [-4,0,4], y: [-2,0,5], values: [[1,2,-3],[5,1,2],[-2,4,3]], colorPalette: "green,blue" });
+chart.polyline("line", { x: [0,3,7], y: [0,6,8], stroke: "blue", thickness: 3 });
 ```
 
 ### ChartViewer
