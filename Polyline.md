@@ -49,4 +49,35 @@ ChartViewer.show(chartDiv, {
 ```
 See [ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/ChartViewer.md#line) for more details.
 
+### Properties
+
+Mandatory properties:
+- `y` is an array of numbers or a set of quantiles.
+
+Optional properties:
+- `x` is an array of numbers.
+- `thickness` defines thickness of the line in pixels; default thickness is 1 pixel.  
+- `stroke` is a string color parsed as CSS color value(https://developer.mozilla.org/en-US/docs/Web/CSS/color_value); default value is `'#4169ed'`.
+- `lineCap` is either `"butt"`, `"round"`, `"square"`; default value is `"butt"`.
+- `lineJoin` is either `"bevel"`, `"round"`, `"miter"`; default value is `"miter"`.
+- `treatAs` is either `"trajectory"` and `"function"`; default value is undefined.
+
 ### Uncertain Data
+
+You can define the position on the vertical axis as uncertain value. Bands corresponding to the quantiles of the uncertain values are dispalyed instead of line segments. Properties `fill68` and `fill95` are colors of bands. If `fill95` is undefined, the default color is `"blue"`. If `fill68` is undefined, the default color is `"pink"`.
+
+Example: 
+
+```Javascript
+chart.polyline("line", { 
+  x: [1, 2, 3, 4, 5], 
+  y: {
+   median: [0.003, 0.1, 3, 4, 5],
+   lower95: [0.001, 0.01, 2, 3, 4],
+   upper95: [0.005, 0.2, 4, 5, 6],
+   lower68: [0.001, 0.05, 2.5, 3.5, 4.5],
+   upper68: [0.004, 0.2, 3.7, 4.8, 5.5] 
+  },
+  fill68: "green"
+});
+```
