@@ -12,16 +12,11 @@ Chart
 # Plots
 [Polyline](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Polyline)  
 [Markers](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)  
+Area
 Bar Chart  
 [Heatmap](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)  
 DOM Plot  
 [Bing Maps](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Bing-Maps)
-
-# Uncertain Data
-Box-and-whisker  
-Petals  
-Bull-eyes  
-Uncertain heatmap
 
 # Other Topics
 Axes  
