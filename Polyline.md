@@ -57,7 +57,7 @@ Mandatory properties:
 Optional properties:
 - `x` is an array of numbers.
 - `thickness` defines thickness of the line in pixels; default thickness is 1 pixel.  
-- `stroke` is a string color parsed as CSS color value (https://developer.mozilla.org/en-US/docs/Web/CSS/color_value); default value is `'#4169ed'`.
+- `stroke` is a string color parsed as CSS color [value] (https://developer.mozilla.org/en-US/docs/Web/CSS/color_value); default value is `'#4169ed'`.
 - `lineCap` is either `"butt"`, `"round"`, `"square"`; default value is `"butt"`.
 - `lineJoin` is either `"bevel"`, `"round"`, `"miter"`; default value is `"miter"`.
 - `treatAs` is either `"trajectory"` and `"function"`; default value is undefined.
