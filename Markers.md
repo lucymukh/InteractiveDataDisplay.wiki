@@ -138,7 +138,7 @@ If some element of `x` or `y` has value `NaN`, the corresponding marker is not d
 
 ### Uncertain Data
 
-The shapes `"petals"`, `"bull-eye"`, `"boxwhisker"` allow to draw `data` if one of the properties is uncertain. Uncertain variable is represented as a set of quantiles.
+The shapes `"petals"`, `"bull-eye"`, `"boxwhisker"` allow drawing `data` if one of the properties is uncertain. Uncertain variable is represented as a set of quantiles.
 Particular qualities for each shape are described below.
 
 #### Petals
