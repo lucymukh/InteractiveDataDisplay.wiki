@@ -49,4 +49,31 @@ ChartViewer.show(chartDiv, {
 ```
 See [ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/ChartViewer.md#heatmap) for more details.
 
+### Properties
+
+Mandatory properties:
+- `values` is an array of numbers or a set of quantiles. An array may be one- or two-dimensional.
+
+Optional properties:
+- `x` is an array of numbers or a set of quantiles.
+- `y` is an array of numbers or a set of quantiles.
+- `colorPalette` is an instance of `InteractiveDataDisplay.ColorPalette` which allows to get a color from a number. A default palette is used if the property is missed.
+- `treatAs` is either `"discrete"`, `"gradient"`. It is used only if `values` is one-dimensional array.
+
 ### Uncertain Data
+
+You can define `values` as uncertain value. In this case, plot represents a median value of data. You can use probes in ChartViewer or set property `interval` to see uncertainty value.  
+
+Example:
+```JavaScript
+chart.heatmap("heatmap", { 
+  x: [-1, 0, 1, -1, 0, 1, -1, 0, 1],
+  y: [-1, -1, -1, 0, 0, 0, 1, 1, 1],
+  values: {
+   median: [1, 2, 3, 4, 5, 4, 3, 2, 1],
+   lower68: [-3, -1, 1, 1, 4, 2, 1, 0, 0],
+   upper68: [4, 6, 7, 8, 9, 7, 5, 4, 2]
+  },
+  interval: {min: 0, max: 1}
+});
+```
