@@ -15,7 +15,7 @@ Chart
 Bar Chart  
 [Heatmap](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)  
 DOM Plot  
-Bing Maps
+[Bing Maps](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Bing-Maps)
 
 # Uncertain Data
 Box-and-whisker  
