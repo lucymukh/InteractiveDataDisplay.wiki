@@ -48,5 +48,8 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
 **Heatmap** plot displays a graphical representation of data where the individual values contained in a matrix are represented as colors. If the values are uncertain, it allows to see quantiles of each point and highlight regions with similar values. [Read more...]
 (https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)
 
+**Area** plot dispays a colored band between two scalar grid functions. [Read more...]
+(https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Area) 
+
 ## Frequent questions
   [[See this separate page|Frequent questions]]
