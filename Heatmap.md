@@ -52,14 +52,17 @@ See [ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/b
 ### Properties
 
 Mandatory properties:
-- `values` is an array of numbers or a set of quantiles. An array may be one- or two-dimensional.
+- `values` is an array of numbers or a set of quantiles. An array may be one- or two-dimensional. May contain `NaN` indicating the missing value.
 
 Optional properties:
-- `x` is an array of numbers or a set of quantiles.
-- `y` is an array of numbers or a set of quantiles.
-- `colorPalette` is an instance of `InteractiveDataDisplay.ColorPalette` which allows to get a color from a number. A default palette is used if the property is missed.
-- `treatAs` is either `"discrete"`, `"gradient"`. It is used only if `values` is one-dimensional array.
+- `x` is an array of numbers. May contain `NaN` indicating the missing value.
+- `y` is an array of numbers. May contain `NaN` indicating the missing value.
+- `colorPalette` is an instance of `InteractiveDataDisplay.ColorPalette` which allows to get a color from a number. A default palette is used if this property is missed.
+- `treatAs` is either `"discrete"`, `"gradient"`. It is used only if `values` is one-dimensional array. If `values` is two-dimensional array the mode is selected automatically. If number of values in arrays of coordinates are equal to corresponding dimensions of data array then heatmap is rendered in a gradient mode. If number of coordinate values are greater by one than dimensions of data then heatmap is rendered in a matrix (discrete or bitmap) mode. 
+- `opacity` is a number between 0 and 1, where 0 means transparent, 1 means opaque heatmap.
 
+`x` and `y` represent arrays of corresponding coordinates of grid points, `values` is an array of values in these grid points. If `x` or `y` series are missing they are considered to be sequential integers. Both `x` and `y` arrays should have at least two elements.
+ 
 ### Uncertain Data
 
 You can define `values` as uncertain value. In this case, plot represents a median value of data. You can use probes in Chart Viewer or set property `interval` to see uncertainty value.  
