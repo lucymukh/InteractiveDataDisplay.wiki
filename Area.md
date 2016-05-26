@@ -36,6 +36,7 @@ The following example adds `"area"` plot to the `chart`; `x`, `y1` and `y2` are 
 chart.area("band", { x: [0,3,7], y1: [0,6,8], y2: [2,8,12], fill: "green" });
 ```
 
+See the sample page [Dynamic Area](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/samples/DynamicArea.html).
 ### ChartViewer
 
 When building ChartViewer, use `Plot.band(plotInfo)`:
