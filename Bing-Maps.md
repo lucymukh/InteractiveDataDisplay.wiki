@@ -1,6 +1,6 @@
 ####IDD
 
-How add Bing Maps in a chart:
+How to add Bing Maps in a chart:
 
 ```HTML
 <script type="text/javascript" src="http://ecn.dev.virtualearth.net/mapcontrol/mapcontrol.ashx?v=7.0"></script>
