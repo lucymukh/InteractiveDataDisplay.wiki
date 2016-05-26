@@ -1,3 +1,8 @@
+Bing Maps plot is a special type of a plot representing a map to be used as a background layer for other plots. It is based on Bing Maps AJAX Control version 7. To enable the Bing Maps plot on a page:
+- Include a <script> with a link to the control (see the sample below). 
+- Declare a plot using the “data-idd-plot” attribute equal to ”bingMaps”.
+- Set the attribute “data-idd-mapKey” with correct value (keys can be received at http://www.bingmapsportal.com/).
+
 ####IDD
 
 How to add Bing Maps in a chart:
