@@ -20,7 +20,7 @@ DOM Plot
 
 # Other Topics
 Axes  
-Legend  
+[Legend](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Legend)  
 Color Palette  
 Navigation  
 Bound Plots  
