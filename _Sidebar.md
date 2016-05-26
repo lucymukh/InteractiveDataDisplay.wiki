@@ -12,7 +12,7 @@ Chart
 # Plots
 [Polyline](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Polyline)  
 [Markers](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)  
-Area  
+[Area](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Area)  
 Bar Chart  
 [Heatmap](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)  
 DOM Plot  
