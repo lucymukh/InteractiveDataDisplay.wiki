@@ -1,4 +1,4 @@
-An InteractiveDataDisplay plot which dispays a colored band between two scalar grid functions. The space between lines y1[i](x[i]) and y2[i](x[i]) is filled with a solid color; the boundaries are not stroked.
+An InteractiveDataDisplay plot which dispays a colored band between two scalar grid functions. The space between lines `y1[i](x[i])` and `y2[i](x[i])` is filled with a solid color; the boundaries are not stroked.
 
 ## API 
 
