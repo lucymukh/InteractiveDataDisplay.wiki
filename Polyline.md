@@ -55,7 +55,7 @@ Mandatory properties:
 - `y` is an array of numbers or a set of quantiles.
 
 Optional properties:
-- `x` is an array of numbers.
+- `x` is an array of numbers. If `x` data series are missing then it is considered to be sequential integers. 
 - `thickness` defines thickness of the line in pixels; default thickness is 1 pixel.  
 - `stroke` is a string color parsed as CSS color [value] (https://developer.mozilla.org/en-US/docs/Web/CSS/color_value); default value is `'#4169ed'`.
 - `lineCap` is either `"butt"`, `"round"`, `"square"`; default value is `"butt"`.
