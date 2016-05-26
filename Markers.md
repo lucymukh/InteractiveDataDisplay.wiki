@@ -146,11 +146,15 @@ A kind of markers when shape indicates level of uncertainty.
 Size is default and same for all markers. Property `size` is a set of quantiles which contains `median`, `lower95`,  `upper95` (arrays of numbers). 
 `sizePalette` is unnecessary.
 
+See the sample code [Markers with size uncertain data] (https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/samples/Markers%20with%20size%20uncertain%20data.html).
+
 #### Bull-eyes
 
 A kind of markers when outer and inner colors indicate level of uncertainty. 
 - `size` is a number (a size in pixels, same for all markers).
 - `color` is a set of quantiles which contains `median`, `lower95`, `upper95` (arrays of numbers). 
+
+See the sample code [Markers with color uncertain data] (https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/samples/Markers%20with%20color%20uncertain%20data.html).
 
 #### Box-and-whisker
 
@@ -158,6 +162,8 @@ https://en.wikipedia.org/wiki/Box_plot
 - `size` is a number (a size in pixels, same for all markers).
 - `color` is a string color (same for all markers).
 - `y` is a set of quantiles, which contains `median`, `lower68`, `upper68`, `lower95`, `upper95` (arrays of numbers). 
+
+See the sample code [Boxplot sample] (https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/samples/Boxplot%20sample.html).
 
 ### Custom Shape
 
