@@ -13,4 +13,4 @@ An example of creating legend for figure:
 </div>
 ```
 
-You can also add legend by using `InteractiveDataDisplay.Legend(plotDiv, legendDiv, isCompact)`.
+You can also add legend into DIV element by using `InteractiveDataDisplay.Legend(plotDiv, legendDiv, isCompact)`. This function creates legend for plots in `plotDiv` element and put it in `legendDiv` element. If `isCompact` is `true` the function creates compact legend otherwise extended legend.
