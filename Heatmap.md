@@ -62,7 +62,7 @@ Optional properties:
 
 ### Uncertain Data
 
-You can define `values` as uncertain value. In this case, plot represents a median value of data. You can use probes in ChartViewer or set property `interval` to see uncertainty value.  
+You can define `values` as uncertain value. In this case, plot represents a median value of data. You can use probes in Chart Viewer or set property `interval` to see uncertainty value.  
 
 Example:
 ```JavaScript
