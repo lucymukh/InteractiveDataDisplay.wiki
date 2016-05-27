@@ -143,7 +143,7 @@ Particular qualities for each shape are described below.
 
 #### Petals
 A kind of markers when shape indicates level of uncertainty. 
-Size is default and same for all markers. Property `size` is a set of quantiles which contains `median`, `lower95`,  `upper95` (arrays of numbers). 
+Size is default and same for all markers. Property `size` is a set of quantiles which contains `lower95`,  `upper95` (arrays of numbers). 
 `sizePalette` is unnecessary.
 
 See the sample code [Markers with size uncertain data] (https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/samples/Markers%20with%20size%20uncertain%20data.html).
