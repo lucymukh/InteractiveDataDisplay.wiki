@@ -5,4 +5,4 @@ Chart
 
 ChartViewer
 -------------
-![ChartViewer](https://raw.githubusercontent.com/predictionmachines/InteractiveDataDisplay/gh-pages/images/ChartViewerUI.png)
+<a href="https://raw.githubusercontent.com/predictionmachines/InteractiveDataDisplay/gh-pages/images/ChartViewerUI.png" target="_blank">![ChartViewer](https://raw.githubusercontent.com/predictionmachines/InteractiveDataDisplay/gh-pages/images/ChartViewerUI.png)</a>
