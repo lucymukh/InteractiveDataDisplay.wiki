@@ -16,7 +16,7 @@
 
 [How can I add axes labels (titles)?](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/How-can-I-add-axes-labels-(titles)%3F)
 
-
+How can I display heatmap in IE10?
 
 
  
