@@ -138,11 +138,14 @@ If some element of `x` or `y` has value `NaN`, the corresponding marker is not d
 
 ### Uncertain Data
 
-The shapes `"petals"`, `"bull-eye"`, `"boxwhisker"` allow drawing `data` if one of the properties is uncertain. Uncertain variable is represented as a set of quantiles.
+The shapes `"petals"`, `"bulleye"`, `"boxwhisker"` allow drawing `data` if one of the properties is uncertain. Uncertain variable is represented as a set of quantiles.
 Particular qualities for each shape are described below.
 
 #### Petals
+
 A kind of markers when shape indicates level of uncertainty. 
+
+The `shape` must be `"petals"`.
 Size is default and same for all markers. Property `size` is a set of quantiles which contains `lower95`,  `upper95` (arrays of numbers). 
 `sizePalette` is unnecessary.
 
@@ -151,6 +154,8 @@ See the sample code [Markers with size uncertain data] (https://github.com/predi
 #### Bull-eyes
 
 A kind of markers when outer and inner colors indicate level of uncertainty. 
+
+The `shape` must be `"bulleye"`.
 - `size` is a number (a size in pixels, same for all markers).
 - `color` is a set of quantiles which contains `median`, `lower95`, `upper95` (arrays of numbers). 
 
@@ -159,6 +164,8 @@ See the sample code [Markers with color uncertain data] (https://github.com/pred
 #### Box-and-whisker
 
 https://en.wikipedia.org/wiki/Box_plot
+
+The `shape` must be `"boxwhisker"`.
 - `size` is a number (a size in pixels, same for all markers).
 - `color` is a string color (same for all markers).
 - `y` is a set of quantiles, which contains `median`, `lower68`, `upper68`, `lower95`, `upper95` (arrays of numbers). 
