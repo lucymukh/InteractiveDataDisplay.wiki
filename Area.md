@@ -13,11 +13,11 @@ In HTML, an area plot is indicated by the attribute ``data-idd-plot="polyline"``
 </script>
 
 <div id="chart" data-idd-plot="chart" style="width: 800px; height: 600px;">    
-  <div id="polyline" data-idd-plot="polyline" data-idd-style="stroke: rgb(89,150,255), thickness: 3">
-  x y   
-  0 0 
-  3 6 
-  7 8 
+  <div id="area" data-idd-plot="area" data-idd-style="fill: green">
+  x  y1  y2   
+  0  0   2 
+  3  6   8 
+  7  8  12
   </div>
 </div>
 ```
@@ -33,7 +33,7 @@ and a legend.
 The following example adds `"area"` plot to the `chart`; `x`, `y1` and `y2` are numeric arrays determining position of band.
 
 ```JavaScript
-chart.area("band", { x: [0,3,7], y1: [0,6,8], y2: [2,8,12], fill: "green" });
+chart.area("area", { x: [0,3,7], y1: [0,6,8], y2: [2,8,12], fill: "green" });
 ```
 
 See the sample page [Dynamic Area](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/samples/DynamicArea.html).
@@ -43,7 +43,7 @@ When building ChartViewer, use `Plot.band(plotInfo)`:
 
 ```Javascript
 ChartViewer.show(chartDiv, {
-    "band": Plot.band({ x: [0,3,7], y1: [0,6,8], y2: [2,8,12], fill: "green"})
+    "area": Plot.band({ x: [0,3,7], y1: [0,6,8], y2: [2,8,12], fill: "green"})
 });
 ```
 See [ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/ChartViewer.md#band) for more details.
