@@ -3,7 +3,7 @@ An InteractiveDataDisplay plot which dispays a colored band between two scalar g
 ## API 
 
 ### HTML
-In HTML, an area plot is indicated by the attribute ``data-idd-plot="polyline"``. 
+In HTML, an area plot is indicated by the attribute ``data-idd-plot="area"``. 
 
 ```HTML
 <script type="text/javascript">
