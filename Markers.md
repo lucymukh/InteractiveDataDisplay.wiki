@@ -136,9 +136,11 @@ Used only when the `data.size` is an array of numbers; otherwise, it is ignored.
 
 If some element of `x` or `y` has value `NaN`, the corresponding marker is not displayed.
 
-### Uncertain Data
+### Other Shapes
 
 The shapes `"petals"`, `"bulleye"`, `"boxwhisker"` allow drawing `data` if one of the properties is uncertain. Uncertain variable is represented as a set of quantiles.
+
+The shape `"bars"` allows drawing rectangular bars with lengths proportional to the values that they represent.
 Particular qualities for each shape are described below.
 
 #### Petals
@@ -171,6 +173,12 @@ The `shape` must be `"boxwhisker"`.
 - `y` is a set of quantiles, which contains `median`, `lower68`, `upper68`, `lower95`, `upper95` (arrays of numbers). 
 
 See the sample code [Boxplot sample] (https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/samples/Boxplot%20sample.html).
+
+#### Bar markers
+
+The `shape` must be `"bars"`. 
+- `shadow` is a string color. If it is undefined or `"none"`, no shadow is drawn.
+- `barWidth` is a number, determines the width of bars (same for all markers).
 
 ### Custom Shape
 
