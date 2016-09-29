@@ -43,7 +43,7 @@ When building ChartViewer, use `Plot.band(plotInfo)`:
 
 ```Javascript
 ChartViewer.show(chartDiv, {
-    "area": Plot.band({ x: [0,3,7], y1: [0,6,8], y2: [2,8,12], fill: "green"})
+    "area": Plot.area({ x: [0,3,7], y1: [0,6,8], y2: [2,8,12], fill: "green"})
 });
 ```
 See [ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/ChartViewer.md#band) for more details.
