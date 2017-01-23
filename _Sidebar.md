@@ -14,7 +14,8 @@ Chart
 [Markers](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)  
 [Area](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Area)  
 [Heatmap](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)  
-DOM Plot  
+DOM Plot
+Labels  
 [Bing Maps](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Bing-Maps)
 
 # Other Topics
