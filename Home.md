@@ -21,7 +21,8 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
     <link rel="stylesheet" type="text/css" href="../src/css/idd.css" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script> 
     <script src="https://code.jquery.com/jquery-2.1.4.min.js"></script> 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/rxjs/3.1.2/rx.lite.min.js"></script> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/rxjs/3.1.2/rx.lite.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-mousewheel/3.1.13/jquery.mousewheel.min.js"></script>  
     <script src="scripts/idd.js"></script> 
     ```
 
