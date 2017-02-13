@@ -1,5 +1,7 @@
 # Uncertainty markers plot (Box-and-whisker)
 
+![box-whisker plot](https://github.com/predictionmachines/InteractiveDataDisplay/raw/gh-pages/images/BoxPlot.PNG)
+
 [https://en.wikipedia.org/wiki/Box_plot](https://en.wikipedia.org/wiki/Box_plot)
 
 You may want to read about general approach to the KnockoutJS support in IDD [here](KnockoutJS support).
