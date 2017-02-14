@@ -17,7 +17,7 @@ _Remark: Length of iddX and outer iddValues array must be the same. Length of id
 Optional bindings:
 
 * iddOpacity (number) - must be between 0 and 1. 1 is opaque heatmap, 0 is fully transparent
-* iddColorPalette (string) - a color palette string. See **palette syntax link**
+* iddColorPalette (string) - a color palette string. See [[color palette definition syntax|Color Palette]]
 
 **Source code: View**
 
