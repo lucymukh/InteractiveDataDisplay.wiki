@@ -14,7 +14,10 @@ Presence or absence of the plot is controlled with default Knockout control flow
 Plotted data and individual properties are controlled with custom bindings.
 
 See these dedicated pages about your Knockout usage opportunities:
+* [[Area plot|KnockoutJS: Area plot]]
 * [[Markers|KnockoutJS: Markers plot]]
+* [[Heatmap|KnockoutJS: Heatmap]]
+* [[Label plot|KnockoutJS: Label plot]]
 * [[Uncertainty markers (Box and whisker)|KnockoutJS: Uncertainty markers plot (Box and whisker)]]
 * [[Uncertainty markers (Petals and BullEye)|KnockoutJS: Uncertainty markers plot (Petals and BullEye)]]
 
