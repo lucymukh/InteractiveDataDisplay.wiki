@@ -18,6 +18,15 @@ Chart
 [Labels](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Labels)  
 [Bing Maps](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Bing-Maps)
 
+# KnockoutJS
+[[Intro|KnockoutJS support]]  
+[[Area plot|KnockoutJS: Area plot]]  
+[[Heatmap|KnockoutJS: Heatmap]]  
+[[Markers|KnockoutJS: Markers plot]]  
+[[Label plot|KnockoutJS: Label plot]]  
+[[Box and whisker plot|KnockoutJS: Uncertainty markers plot (Box and whisker)]]  
+[[Petals and BullEye plot|KnockoutJS: Uncertainty markers plot (Petals and BullEye)]]  
+
 # Other Topics
 Axes  
 [Legend](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Legend)  
