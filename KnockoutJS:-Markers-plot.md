@@ -11,7 +11,7 @@ Mandatory bindings:
 * iddX (number array) - horizontal coordinates data series
 * iddY (number array) - vertical coordinates data series
 
-_Remark: Length of iddX and iddY must be the same_
+_Remark: Length of iddX and iddY must be the sameю The plot will not be drawn until the length is the same._
 
 Optional bindings:
 * iddShape (string) - visual shape of the markers
@@ -45,4 +45,4 @@ Optional bindings:
     });
 ```
 
-**Sample link**
+**[Interactive sample](https://predictionmachines.github.io/InteractiveDataDisplay/samples/samples/KO.Markers.html)**
