@@ -6,7 +6,7 @@ IDD plots can be controlled with KnockoutJS. The bindings can control entire plo
 2. Source **idd_knockout.js** or i**dd_knockout.min.js**
 3. Start using bindings
 
-If you prefer samples, there is a group of Knockout related samples here. **Place a link here**
+If you prefer samples, there is a group of Knockout related samples **[here](https://predictionmachines.github.io/InteractiveDataDisplay/samples/IDDSamples.html)**.
 
 # General approach
 Presence or absence of the plot is controlled with default Knockout control flow bindings (e.g. [foreach](//knockoutjs.com/documentation/foreach-binding.htm), [if](//knockoutjs.com/documentation/if-binding.html))
