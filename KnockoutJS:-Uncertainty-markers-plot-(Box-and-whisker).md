@@ -18,6 +18,8 @@ Mandatory bindings:
 * iddLower68 (number array) - lower 68% values data series (e.g. bottom of the box)
 * iddLower95 (number array) - lower 95% values data series (e.g. lower whisker)
 
+_Remark: the length of all of the arrays above must be the same. The plot will not be drawn until the length is the same._
+
 Optional bindings:
 * iddSize (number) - a size in pixels, same for all markers
 * iddColor (string) - box color (same for all markers)
@@ -57,4 +59,4 @@ Optional bindings:
     });
 ```
 
-**Sample link**
+**[Interactive sample](https://predictionmachines.github.io/InteractiveDataDisplay/samples/samples/KO.UncertaintyMarkers.html)**
