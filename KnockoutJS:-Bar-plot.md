@@ -12,7 +12,7 @@ Mandatory bindings:
 * iddX (number array) - horizontal coordinates of bar centers
 * iddY (number array) - height of the bars
 
-_Remark: Length of iddX and iddY must be the same. Otherwise the plot will not be drawn_
+_Remark: Length of iddX and iddY must be the same. The plot will not be drawn until the length is the same._
 
 Optional bindings:
 * iddColor (string array) - colors of the bars
