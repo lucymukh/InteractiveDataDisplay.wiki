@@ -14,7 +14,7 @@ Mandatory bindings:
 * iddY (number array) - vertical coordinates data series
 * iddLabelsText (string array) - a sentences to type
 
-_Remark: Length of iddX, iddY and iddLabelsText must be the same_
+_Remark: Length of iddX, iddY and iddLabelsText must be the same. The plot will not be drawn until the length is the same._
 
 **Source code: View**
 
@@ -34,4 +34,4 @@ _Remark: Length of iddX, iddY and iddLabelsText must be the same_
     });
 ```
 
-**Sample link**
+**[Interactive sample](https://predictionmachines.github.io/InteractiveDataDisplay/samples/samples/KO.Labels.html)**
