@@ -12,7 +12,7 @@ Mandatory bindings:
 * iddY1 (number array) - vertical coordinates of lower area bound
 * iddY2 (number array) - vertical coordinates of upper area bound
 
-_Remark: Length of iddX, iddY1 and iddY2 must be the same_
+_Remark: Length of iddX, iddY1 and iddY2 must be the same. The plot will not be drawn until the length is the same._
 
 Optional bindings:
 
@@ -37,4 +37,4 @@ Optional bindings:
     });
 ```
 
-**Sample link**
+**[Interactive sample](https://predictionmachines.github.io/InteractiveDataDisplay/samples/samples/KO.Area.html)**
