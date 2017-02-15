@@ -14,6 +14,8 @@ Mandatory bindings:
 * iddUpper95 (number array) - upper bound of uncertain values data series
 * iddLower95 (number array) - lower bound of uncertain values data series
 
+_Remark: the length of all of the arrays above must be the same. The plot will not be drawn until the length is the same._
+
 **Source code: View**
 
 ```html
@@ -40,7 +42,7 @@ Mandatory bindings:
     });
 ```
 
-**Sample link**
+**[Interactive sample](https://predictionmachines.github.io/InteractiveDataDisplay/samples/samples/KO.UncertaintyMarkers.html)**
 
 # Uncertainty markers plot (BullEye)
 
@@ -54,6 +56,8 @@ Mandatory bindings:
 * iddY (number array) - vertical coordinates data series
 * iddUpper95 (number array) - upper bound of uncertain values data series
 * iddLower95 (number array) - lower bound of uncertain values data series
+
+_Remark: the length of all of the arrays above must be the same. The plot will not be drawn until the length is the same._
 
 **Source code: View**
 
@@ -83,4 +87,4 @@ Mandatory bindings:
     });
 ```
 
-**Sample link**
+**[Interactive sample](https://predictionmachines.github.io/InteractiveDataDisplay/samples/samples/KO.UncertaintyMarkers.html)**
