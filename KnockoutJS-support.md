@@ -15,6 +15,7 @@ Plotted data and individual properties are controlled with custom bindings.
 
 See these dedicated pages about your Knockout usage opportunities:
 * [[Area plot|KnockoutJS: Area plot]]
+* [[Bars|KnockoutJS: Bar plot]]
 * [[Markers|KnockoutJS: Markers plot]]
 * [[Heatmap|KnockoutJS: Heatmap]]
 * [[Label plot|KnockoutJS: Label plot]]
