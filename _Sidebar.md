@@ -21,6 +21,7 @@ Chart
 # KnockoutJS
 [[Intro|KnockoutJS support]]  
 [[Area plot|KnockoutJS: Area plot]]  
+[[Bars plot|KnockoutJS: Bar plot]]   
 [[Heatmap|KnockoutJS: Heatmap]]  
 [[Markers|KnockoutJS: Markers plot]]  
 [[Label plot|KnockoutJS: Label plot]]  
