@@ -12,7 +12,7 @@ Mandatory bindings:
 * iddY (number array) - vertical grid coordinates
 * iddValues ((number array) array) - values to color
 
-_Remark: Length of iddX and outer iddValues array must be the same. Length of iddY and inner iddValues arrays must be the same_
+_Remark: Length of iddX and outer iddValues array must be the same. Length of iddY and inner iddValues arrays must be the same. The plot will not be drawn until the length is the same._
 
 Optional bindings:
 
@@ -37,4 +37,4 @@ Optional bindings:
     });
 ```
 
-**Sample link**
+**[Interactive sample](https://predictionmachines.github.io/InteractiveDataDisplay/samples/samples/KO.Heatmap.html)**
