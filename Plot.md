@@ -23,7 +23,7 @@ Each plot (if needs) should an individual canvas element so that it could be upd
 
 ## Related topics
 
-[[Plot Rendering|Plot Rendering]]
+[[Update layout|Update-layout-&-rendering-algorithms-for-plot]]
 
 ## Properties
 
