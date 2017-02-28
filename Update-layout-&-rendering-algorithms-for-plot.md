@@ -33,4 +33,6 @@ for all plots and individually using `plot.padding`.
 
 ## Deferred update layout
 
-`Plot.requestUpdateLayout()` sets the timeout to invoke `Plot.updateLayout()`. Such request cancels all previously requested renderings (requested via `Plot.requestNextFrame`) because layout update includes rendering. If rendering is requested after layout update is requested, it is ignored.
+`Plot.requestUpdateLayout()` sets a zero timeout to invoke `Plot.updateLayout()`. Such request cancels all previously requested renderings (requested via `Plot.requestNextFrame`) because layout update includes rendering. If rendering is requested after layout update is requested, it is ignored.
+
+
