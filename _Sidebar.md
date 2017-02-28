@@ -4,8 +4,7 @@
 [Export to SVG](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Export-to-SVG)  
 
 # Containers
-[[Plot|Plot]]
-
+[[Plot|Plot]]  
 Figure  
 Chart  
 [ChartViewer](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/ChartViewer)
