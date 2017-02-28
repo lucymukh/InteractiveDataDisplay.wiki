@@ -30,7 +30,7 @@ Chart
 [[Petals and BullEye plot|KnockoutJS: Uncertainty markers plot (Petals and BullEye)]]  
 
 # Other Topics
-[[Plot Rendering|Plot Rendering]]  
+[[Update layout|Update-layout-&-rendering-algorithms-for-plot]]  
 Axes  
 [Legend](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Legend)  
 Color Palette  
