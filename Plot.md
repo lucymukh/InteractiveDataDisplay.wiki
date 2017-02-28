@@ -20,6 +20,8 @@ Master plot layouts its children plots so that they all have same output screen 
 All children plots have same plot transform as their master, but may have different data transforms. 
 Each plot (if needs) should an individual canvas element so that it could be updated separately from others, if only its data changes.
 
+## Properties
+
 Properties of a plot are listed in the table.
 
 - host
