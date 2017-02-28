@@ -22,8 +22,6 @@ Each plot (if needs) should an individual canvas element so that it could be upd
 
 ## Properties
 
-Properties of a plot are listed in the table.
-
 - `host` returns a JQuery of a DIV element hosting the plot.
 
 - `name`
@@ -81,3 +79,43 @@ Structure: `{ scaleX, scaleY, offsetX, offsetY, plotToScreenX, plotToScreenY, sc
 - `flatRendering`
  
 
+## Events
+
+IDD uses [JQuery events](https://api.jquery.com/category/events/event-object/).
+
+- `appearanceChanged`
+
+- `childrenChanged` occurs when new immediate child plot is added or removed. Arguments: `{type: "add"|"remove", plot: Plot}`.
+
+- `isAutoFitChanged`
+
+- `visibleRectChanged`
+
+- `plotRemoved`
+
+- `orderChanged`
+
+
+## Methods
+
+- `getTitle(property)` returns a user-readable title for a property of a plot.
+E.g. can return "age" for property "color".
+If there is no user-defined title, returns the given property name as it is.
+
+- `setTitles(titles)`
+
+- `destroy()` uninitializes the plot.
+
+- `remove()` logically removes the plot from its master and physically destroys its host element by calling JQuery's `remove` for the host.
+
+- `removeMap()`
+
+- `getPlotsSequence` gets a flat array of all children plots.
+
+- `addChild(Plot)` logically adds a child to _children_, fires the event `childrenChanged` and requests layout update. The given plot's host must be already properly added to the master's host.
+
+- `removeChild(plot)` logically removes a child plot. It doesn't destroys the child's DOM element.
+    * An argument plot is either the plot object or child name. The child may be immediate or not.    
+    * Returns true if the child plot was found and removed. 
+
+- `exportToSvg()` renders the plot to SVG image and returns it as an instance of [SVG](https://github.com/svgdotjs/svg.js).
