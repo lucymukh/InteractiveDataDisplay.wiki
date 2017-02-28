@@ -10,4 +10,10 @@
 
 Private method `Plot.setVisibleRegion` disables auto-fit (if it is enabled), takes a desired visible rectangle, and saves it in the private field `_plotRect`, and asynchronously updates the layout which will make the saved rectangle actual. This method is called during the navigation’s animation and to synchronize visible rectangles of bound plots (see Bound plots). For the latter, the method takes the second argument which suppresses notifications for bound plots in the coming update layout (to avoid echo in the binding). 
 
-<a href="https://raw.githubusercontent.com/predictionmachines/InteractiveDataDisplay/gh-pages/images/IddUpdateLayout.png" target="_blank">![Update layout and rendering](https://raw.githubusercontent.com/predictionmachines/InteractiveDataDisplay/gh-pages/images/IddUpdateLayout.png)</a>
+<a href="https://raw.githubusercontent.com/predictionmachines/InteractiveDataDisplay/gh-pages/images/IddUpdateLayout.png" target="_blank">![Update layout](https://raw.githubusercontent.com/predictionmachines/InteractiveDataDisplay/gh-pages/images/IddUpdateLayout.png)</a>
+
+Update layout algorithm takes the current screen size of the master plot’s host DIV element and the desired visible rectangle in plot coordinates (depends on whether auto fit mode is enabled or not), then measure new layout and arranges the children elements:
+* computes visible plot plane region from bounding boxes of dependent plots (if auto fit is enabled), 
+* computes and updates the physical layout (incl. size) of the plot’s inner HTML elements (this may concern visible plot region),
+* forces rendering for each plot.
+
