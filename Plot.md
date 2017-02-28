@@ -1,9 +1,9 @@
 Plot is represented as `InteractiveDataDisplay.Plot` object which is a prototype for all other kinds of plots.
 
-Plot maintains a _coordinate transform_ which is a composition of a _data transform_ and a _plot transform_. Data transform function is applied to a data point `(xd,yd)` and produces a plot plane point `(xp, yp)`.
+Plot maintains a _plot transform_ which is a composition of a _data transform_ and a _coordinate transform_. Data transform function is applied to a data point `(xd,yd)` and produces a plot plane point `(xp, yp)`.
 For instance, if the data transform is `xp = log(xd), yp = yd`, the x-axis is logarithmic and y-axis is linear. 
 
-The _plot transform_ then maps a plot plane point to a screen pixel `(xs, ys)`. The _plot transform_ also determines a visible region in a plot plane with given screen size. 
+The _coordinate transform_ then maps a plot plane point to a screen pixel `(xs, ys)`. The coordinate transform also determines a visible region in a plot plane with given screen size. 
 
 Plot is hosted in a DIV element (only one plot can be hosted in a single DIV element) which is used as a visual output of the plot. It determines the screen region for the plot. Plot can place `canvas` or `svg` element into the DIV and render in it, or it can place any DOM element within the DIV and position it in the plot plane.
 
@@ -15,9 +15,51 @@ Children plots can be grouped into a DIV element; in this case they can be shown
 
 Master plot layouts its children plots so that they all have same output screen region. 
 
-[[Figure|Figure]] plot is a plot with predefined layout which contains children plots and axes with user-defined placement.
+[[Figure|Figure]] plot is a plot with predefined layout which contains children plots and axes with a user-defined placement.
 
 All children plots have same plot transform as their master, but may have different data transforms. 
 Each plot (if needs) should an individual canvas element so that it could be updated separately from others, if only its data changes.
 
 Properties of a plot are listed in the table.
+
+- host
+- name
+- instanceId
+- isMaster
+- master 
+- children
+- xDataTransform
+- yDataTransform
+
+- `coordinateTransform` returns an object with scales and offsets as well as two-way functions converting a point in a plot plane to a point in a screen plane and backwards. 
+Children plots return the function of their master plot.
+Structure: `{ scaleX, scaleY, offsetX, offsetY, plotToScreenX, plotToScreenY, screenToPlotX, screenToPlotY }`.
+
+
+- visibleRect
+- screenSize
+
+- `aspectRatio` if defined, makes the `SetVisibleRegion` to keep the given aspect ratio. When set to a child plot, automatically propagated to the master plot and to all other children.
+
+- isAutoFitEnabled
+- doFitOnDataTransformChanged
+
+- `isVisible` determines whether the plot (with its children plots) should be rendered or not.
+
+- `isInAnimation` is true if someone from outside is performing an animation for the plot and will call at least once the `Render` method soon. This allows to skip rendering and rely on animation requests.
+
+- `requestsRender` is true if the plot needs to re-draw its output.
+
+- isRendered
+- padding
+- order
+- tooltipSettings
+- isToolTipEnabled
+- `titles` allows set titles for the plot's properties.
+ E.g. `{ 'color' : 'age' }` sets the `'age'` title for the color data series.
+ Given titles are displayed in legends and tooltips.
+
+- mapControl
+- flatRendering
+ 
+
