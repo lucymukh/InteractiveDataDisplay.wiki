@@ -24,14 +24,18 @@ Each plot (if needs) should an individual canvas element so that it could be upd
 
 Properties of a plot are listed in the table.
 
-- host
+- `host` returns a JQuery of a DIV element hosting the plot.
 - name
 - instanceId
-- isMaster
-- master 
-- children
-- xDataTransform
-- yDataTransform
+
+- `isMaster` returns true if the plot is a master plot.
+- `master` returns a master plot for the plot. If the plot is master, the property returns the plot itself.
+- `children` returns an array of immediate children of the plot.
+
+- `xDataTransform`, `yDataTransform` allow to set or get partial functions which convert a point in a data plane to a point in a plot plane. Structure: `{ dataToPlot, domain }` (see [idd.transform.js](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/src/idd/idd.transforms.js) for details).
+Domain restricts allowed region of the plot plane so that the visible region for the must belong to this set.
+If domain is undefined, the functions are total.
+
 
 - `coordinateTransform` returns an object with scales and offsets as well as two-way functions converting a point in a plot plane to a point in a screen plane and backwards. 
 Children plots return the function of their master plot.
