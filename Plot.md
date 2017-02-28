@@ -7,7 +7,7 @@ The _plot transform_ then maps a plot plane point to a screen pixel `(xs, ys)`. 
 
 Plot is hosted in a DIV element (only one plot can be hosted in a single DIV element) which is used as a visual output of the plot. It determines the screen region for the plot. Plot can place `canvas` or `svg` element into the DIV and render in it, or it can place any DOM element within the DIV and position it in the plot plane.
 
-Plot can have `children plots`. Top level plot called a `master plot`. DIV elements of children plots must belong to the DIV element of their master plot, but may have tree-structure with the constraints:
+Plot can have _children plots_. Top level plot called a _master plot-. DIV elements of children plots must belong to the DIV element of their master plot, but may have tree-structure with the constraints:
 - Only DIVs included to another DIV (but not any other HTML element) can be considered as children.
 - Inner DIV element can be marked as a master plot; in this case it is not considered as a child of the outer plot.
 
