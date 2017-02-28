@@ -25,11 +25,15 @@ Each plot (if needs) should an individual canvas element so that it could be upd
 Properties of a plot are listed in the table.
 
 - `host` returns a JQuery of a DIV element hosting the plot.
-- name
-- instanceId
+
+- `name`
+
+- `instanceId`
 
 - `isMaster` returns true if the plot is a master plot.
+
 - `master` returns a master plot for the plot. If the plot is master, the property returns the plot itself.
+
 - `children` returns an array of immediate children of the plot.
 
 - `xDataTransform`, `yDataTransform` allow to set or get partial functions which convert a point in a data plane to a point in a plot plane. Structure: `{ dataToPlot, domain }` (see [idd.transform.js](https://github.com/predictionmachines/InteractiveDataDisplay/blob/master/src/idd/idd.transforms.js) for details).
@@ -42,13 +46,15 @@ Children plots return the function of their master plot.
 Structure: `{ scaleX, scaleY, offsetX, offsetY, plotToScreenX, plotToScreenY, screenToPlotX, screenToPlotY }`.
 
 
-- visibleRect
-- screenSize
+- `visibleRect`
+
+- `screenSize`
 
 - `aspectRatio` if defined, makes the `SetVisibleRegion` to keep the given aspect ratio. When set to a child plot, automatically propagated to the master plot and to all other children.
 
-- isAutoFitEnabled
-- doFitOnDataTransformChanged
+- `isAutoFitEnabled`
+
+- `doFitOnDataTransformChanged`
 
 - `isVisible` determines whether the plot (with its children plots) should be rendered or not.
 
@@ -56,16 +62,22 @@ Structure: `{ scaleX, scaleY, offsetX, offsetY, plotToScreenX, plotToScreenY, sc
 
 - `requestsRender` is true if the plot needs to re-draw its output.
 
-- isRendered
-- padding
-- order
-- tooltipSettings
-- isToolTipEnabled
+- `isRendered`
+
+- `padding` allows to specify a padding in pixels which is added to the bounding box of the plot in fit-to-view.
+
+- `order`
+
+- `tooltipSettings`
+
+- `isToolTipEnabled`
+
 - `titles` allows set titles for the plot's properties.
  E.g. `{ 'color' : 'age' }` sets the `'age'` title for the color data series.
  Given titles are displayed in legends and tooltips.
 
-- mapControl
-- flatRendering
+- `mapControl`
+
+- `flatRendering`
  
 
