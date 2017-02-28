@@ -1,4 +1,5 @@
-Plot is represented as `InteractiveDataDisplay.Plot` object which is a prototype for all other kinds of plots.
+Plot is represented as `InteractiveDataDisplay.Plot` object which is a prototype for all kinds of plots. Still it 
+can be used as is to group other plots.
 
 Plot maintains a _plot transform_ which is a composition of a _data transform_ and a _coordinate transform_. Data transform function is applied to a data point `(xd,yd)` and produces a plot plane point `(xp, yp)`.
 For instance, if the data transform is `xp = log(xd), yp = yd`, the x-axis is logarithmic and y-axis is linear. 
