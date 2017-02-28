@@ -74,6 +74,8 @@ Structure: `{ scaleX, scaleY, offsetX, offsetY, plotToScreenX, plotToScreenY, sc
  E.g. `{ 'color' : 'age' }` sets the `'age'` title for the color data series.
  Given titles are displayed in legends and tooltips.
 
+- `navigation` returns a `Navigation` object attached to the master plot. 
+
 - `mapControl`
 
 - `flatRendering`
@@ -83,13 +85,13 @@ Structure: `{ scaleX, scaleY, offsetX, offsetY, plotToScreenX, plotToScreenY, sc
 
 IDD uses [JQuery events](https://api.jquery.com/category/events/event-object/).
 
-- `appearanceChanged`
+- `appearanceChanged` occurs when plot's property that affects its appearance has been changed.
 
 - `childrenChanged` occurs when new immediate child plot is added or removed. Arguments: `{type: "add"|"remove", plot: Plot}`.
 
 - `isAutoFitChanged`
 
-- `visibleRectChanged`
+- `visibleRectChanged` occurs when `visibleRect` of the master plot has changed. It is fired for the master plot only.
 
 - `plotRemoved`
 
@@ -118,4 +120,26 @@ If there is no user-defined title, returns the given property name as it is.
     * An argument plot is either the plot object or child name. The child may be immediate or not.    
     * Returns true if the child plot was found and removed. 
 
-- `exportToSvg()` renders the plot to SVG image and returns it as an instance of [SVG](https://github.com/svgdotjs/svg.js).
+- `updateLayout()` immediately recomputes layout of the plot's master and renders all children plots.
+
+- `fitToView()` recomputes the visible rectangle so it fits all the plot's visible elements with a padding. 
+    * If called for a child plot, it is redirected for the plot's master. 
+    * Stops an ongoing navigation and turns `isAutoFitEnabled` to false.
+    * Works asynchronously, i.e. doesn't perform layout update immediately.
+
+- `fitToViewX()`, `fitToViewY()`
+
+- `requestNextFrameOrUpdate()`
+If `isAutoFitEnabled` is true and bounding box has changed, it updates the layout; otherwise, requests next frame for this plot. This method should be called from derived plots to efficiently update output.
+
+- `get(p)` finds and returns a plot object which belongs to this plot's master. The argument `p` is either plot name, plot's host id or plot's host element. If plot is not found, returns undefined.
+
+- `exportToSvg()` renders the plot to new SVG image and returns it as an instance of [SVG](https://github.com/svgdotjs/svg.js).
+
+- `exportContentToSvg(plotRect, screenSize, svg)` renders the plot to the given SVG image.
+
+- `exportLegendToSvg(legendDiv)` renders legend of the plot to a new SVG image and returns it.
+
+- `getLegend()`
+
+- `updateOrder(elem, isPrev)`
