@@ -55,7 +55,7 @@ Structure: `{ scaleX, scaleY, offsetX, offsetY, plotToScreenX, plotToScreenY, sc
 
 - `aspectRatio` if defined, makes the `SetVisibleRegion` to keep the given aspect ratio. When set to a child plot, automatically propagated to the master plot and to all other children.
 
-- `isAutoFitEnabled` is set to true, asynchronously fits visible range to the data and updates the plot output; following changes will update the visible region automatically. If set to false, the current visible region will not be updated 
+- `isAutoFitEnabled` if set to true, asynchronously fits visible range to the data and updates the plot output; following changes will update the visible region automatically. If set to false, the current visible region will not be updated 
 when plot data changes.
 
 - `doFitOnDataTransformChanged`
