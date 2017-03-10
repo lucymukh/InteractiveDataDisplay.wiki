@@ -148,4 +148,4 @@ If `isAutoFitEnabled` is true and bounding box has changed, it updates the layou
 
 - `getLegend()`
 
-- `updateOrder(elem, isPrev)` changes order of the plot relatively to another plot.
+- `updateOrder(targetPlot, isPrev)` changes order of the plot relatively to another plot. If `isPrev` is true, this plot is placed below the target plot; otherwise, it is above.
