@@ -70,7 +70,7 @@ when plot data changes.
 
 - `padding` allows to specify a padding in pixels which is added to the bounding box of the plot in fit-to-view.
 
-- `order` is an integer value indicating z-order of plots images. Plots with larger order are displayed above plots with smaller order. Use `Plot.updateOrder` method to change the order.
+- `order` is an integer value indicating z-order of plots images. Plots with greater order are displayed above plots with less order. Use `Plot.updateOrder` method to change the order.
 
 - `tooltipSettings`
 
