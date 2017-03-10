@@ -91,7 +91,7 @@ when plot data changes.
 
 IDD uses [JQuery events](https://api.jquery.com/category/events/event-object/).
 
-- `appearanceChanged` occurs when plot's property that affects its appearance has been changed.
+- `appearanceChanged` occurs when plot's property that affects its appearance has been changed. It is fired for the host of the plot. It is called asynchronously and thus multiple events of this kind can be potentially accumulated into a single event and corresponding legend update occurs just once. This significantly reduces load caused by legend update in case of intensive data update.
 
 - `childrenChanged` occurs when new immediate child plot is added or removed. Arguments: `{type: "add"|"remove", plot: Plot}`.
 
