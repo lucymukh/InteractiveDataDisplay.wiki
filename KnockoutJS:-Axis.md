@@ -16,6 +16,6 @@ type iddAxisSettings = {
 }
 ```
 
-If `type` is `numeric`, the only additional property is `attachGrid`; other properties will be ignored.
+If `type` is "numeric", the only additional property is `attachGrid`; other properties will be ignored.
 
 If `type` is "labels", the `ticks` are mandatory and `labels` are optional. If number of labels is less by one than number of ticks, the labels are displayed between the ticks.
