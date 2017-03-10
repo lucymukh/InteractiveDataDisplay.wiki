@@ -1,4 +1,5 @@
 How to use:
+
 HTML
 ````html
 <div data-idd-axis="numeric" data-idd-placement="bottom" data-bind="iddAxisSettings:XLabels"></div>
