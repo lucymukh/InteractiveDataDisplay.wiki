@@ -3,7 +3,7 @@
 ### Example:
 
 ```html
-<div class="paletteEditor" style="width:250px; margin-right: 10px; display:none" 
+<div class="paletteEditor" style="width:250px;" 
              data-bind="event: { paletteChanged: onPaletteChanged }, iddEditorColorPalette: colorPalette"></div>
 ```
 
