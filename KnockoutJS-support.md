@@ -14,6 +14,7 @@ Presence or absence of the plot is controlled with default Knockout control flow
 Plotted data and individual properties are controlled with custom bindings.
 
 See these dedicated pages about your Knockout usage opportunities:
+* [[General bindings]]
 * [[Area plot|KnockoutJS: Area plot]]
 * [[Bars|KnockoutJS: Bar plot]]
 * [[Polyline|KnockoutJS: Polyline plot]]
