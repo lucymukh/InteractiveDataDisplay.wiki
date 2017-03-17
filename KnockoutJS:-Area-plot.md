@@ -2,7 +2,7 @@
 
 ![Area plot](https://github.com/predictionmachines/InteractiveDataDisplay/raw/gh-pages/images/AreaPlot.PNG)
 
-You may want to read about general approach to the KnockoutJS support in IDD [here](KnockoutJS support).
+You may want to read about general approach to the KnockoutJS support in IDD [[here|KnockoutJS support]].
 This page is about specific plot type.
 
 To create area plot you must create a plot with `data-idd-plot="area"` attribute and three mandatory bindings.
