@@ -30,7 +30,7 @@ Chart
 [[Box and whisker plot|KnockoutJS: Uncertainty markers plot (Box and whisker)]]  
 [[Petals and BullEye plot|KnockoutJS: Uncertainty markers plot (Petals and BullEye)]]  
 [[Axis|KnockoutJS: Axis]] 
-[[Palette Editor|KnockoutJS: Palette Editor]] 
+[[Palette Editor|KnockoutJS: Palette Editor]]   
 
 # Other Topics
 [[Update layout|Update-layout-&-rendering-algorithms-for-plot]]  
