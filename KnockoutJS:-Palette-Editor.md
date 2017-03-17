@@ -1,4 +1,4 @@
-* `iddEditorColorPalette` allows to set an instance 
+* `iddEditorColorPalette` allows to set an instance of InteractiveDataDisplay.ColorPalette to InteractiveDataDisplay.ColorPaletteEditor.
 
 ### Example:
 
