@@ -20,6 +20,7 @@ Chart
 
 # KnockoutJS
 [[Intro|KnockoutJS support]]  
+[[General bindings|General bindings]]  
 [[Area plot|KnockoutJS: Area plot]]  
 [[Bars plot|KnockoutJS: Bar plot]]    
 [[Polyline|KnockoutJS: Polyline plot]]   
