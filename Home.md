@@ -41,16 +41,13 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
 
 ## Available Plots
 
-**Polyline** plot dispays information as straight line segments connecting a series of data points. If a variable that determines the position on the vertical axis is uncertain, bands corresponding to the quantiles of the uncertain values are displayed instead of line segments. [Read more...]
-(https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Polyline)
+**Polyline** plot dispays information as straight line segments connecting a series of data points. If a variable that determines the position on the vertical axis is uncertain, bands corresponding to the quantiles of the uncertain values are displayed instead of line segments. [[Read more...|Polyline]]
 
-**Markers** plot displays data as a collection of points, each having the value of one data series determining the position on the horizontal axis and the value of the other data series determining the position on the vertical axis. Also data series can be bound to marker size and color, and other appearance settings. [Read more...](https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Markers)
+**Markers** plot displays data as a collection of points, each having the value of one data series determining the position on the horizontal axis and the value of the other data series determining the position on the vertical axis. Also data series can be bound to marker size and color, and other appearance settings. [[Read more...|Markers]]
 
-**Heatmap** plot displays a graphical representation of data where the individual values contained in a matrix are represented as colors. If the values are uncertain, it allows to see quantiles of each point and highlight regions with similar values. [Read more...]
-(https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Heatmap)
+**Heatmap** plot displays a graphical representation of data where the individual values contained in a matrix are represented as colors. If the values are uncertain, it allows to see quantiles of each point and highlight regions with similar values. [[Read more...|Heatmap]]
 
-**Area** plot dispays a colored band between two scalar grid functions. [Read more...]
-(https://github.com/predictionmachines/InteractiveDataDisplay/wiki/Area) 
+**Area** plot dispays a colored band between two scalar grid functions. [[Read more...|Area]] 
 
 ## Frequent questions
   [[See this separate page|Frequent questions]]
