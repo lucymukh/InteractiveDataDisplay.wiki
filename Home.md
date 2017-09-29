@@ -49,5 +49,9 @@ and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/scienc
 
 **Area** plot dispays a colored band between two scalar grid functions. [[Read more...|Area]] 
 
+## Other
+
+There is also [Interactive Data Display for WPF](https://github.com/Microsoft/InteractiveDataDisplay.WPF).
+
 ## Frequent questions
   [[See this separate page|Frequent questions]]
