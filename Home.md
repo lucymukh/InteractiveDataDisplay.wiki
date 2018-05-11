@@ -8,7 +8,7 @@ Interactive Data Display has cross-browser compatibility. Supported browsers are
 
 Interactive Data Display can be used in Windows Store applications and supports multitouch on Surface and iPad devices. 
 
-Also there are versions of Interactive Data Display for [WPF](http://dynamicdatadisplay.codeplex.com/)
+Also there are versions of Interactive Data Display for [WPF](https://github.com/Microsoft/InteractiveDataDisplay.WPF)
 and [Silverlight](http://research.microsoft.com/en-us/um/cambridge/groups/science/tools/d3/dynamicdatadisplay.htm) as well.
 
 ### How to start?
