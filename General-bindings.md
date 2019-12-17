@@ -4,4 +4,5 @@
 * `iddIgnoredByFitToViewX`/`iddIgnoredByFitToViewY` (boolean) gets the plot to be ignored by fit-to-view along one of the axes.
 * `iddPlotTitles` provides titles for each property of the plot .
 * `iddEditorColorPalette` to assign a color palette to the color palette editor instance.
-* `iddPlotOrder`(integer) value that controls plots order.
+* `iddPlotOrder` (integer) value that controls plots order.
+* `iddVisibleRegion` (string) sets a visible region. Notation: "x_leftmost x_right y_lowest y_highest"
