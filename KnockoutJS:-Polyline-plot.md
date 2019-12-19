@@ -2,7 +2,7 @@
 
 ![polylineplot](https://github.com/predictionmachines/InteractiveDataDisplay/raw/gh-pages/images/polyline.PNG)
 
-You may want to read about general approach to the KnockoutJS support in IDD [here](KnockoutJS support).
+You may want to read about general approach to the KnockoutJS support in IDD [here](KnockoutJS-support).
 This page is about specific plot type.
 
 To create polyline you must create a plot with `data-idd-plot="polyline"` attribute and two mandatory bindings.
